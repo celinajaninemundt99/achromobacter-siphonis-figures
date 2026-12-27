@@ -1,0 +1,39 @@
+id	original_tip	species	strain	accession	is_type	novel	proposed_type	lineage	exploratory
+T01	GCA_990210275.1	Achromobacter siphonis	24_07_bar22	GCA_990210275.1	FALSE	TRUE	FALSE	A	FALSE
+T02	GCA_059760905.1	Achromobacter siphonis	1011811831	GCA_059760905.1	FALSE	TRUE	FALSE	A	FALSE
+T03	GCA_018195695.1	Achromobacter siphonis	Marseille-Q0513	GCA_018195695.1	FALSE	TRUE	FALSE	A	FALSE
+T04	CJM-achromo-021	Achromobacter siphonis	CJM-achromo-021	GCA_990211925	TRUE	TRUE	TRUE	A	FALSE
+T05	CJM-achromo-013	Achromobacter siphonis	CJM-achromo-013	GCA_990211910	FALSE	TRUE	FALSE	A	FALSE
+T06	CJM-achromo-003	Achromobacter siphonis	CJM-achromo-003	GCA_990211918	FALSE	TRUE	FALSE	A	FALSE
+T07	CJM-achromo-010	Achromobacter siphonis	CJM-achromo-010	GCA_990211926	FALSE	TRUE	FALSE	A	FALSE
+T08	GCA_002902905.1	Achromobacter siphonis	AONIH1	GCA_002902905.1	FALSE	TRUE	FALSE	B	FALSE
+T09	CJM-achromo-006	Achromobacter siphonis	CJM-achromo-006	GCA_990211911	FALSE	TRUE	FALSE	B	FALSE
+T10	CJM-achromo-005	Achromobacter siphonis	CJM-achromo-005	GCA_990211927	FALSE	TRUE	FALSE	B	FALSE
+T11	CJM-achromo-011	Achromobacter siphonis	CJM-achromo-011	GCA_990211921	FALSE	TRUE	FALSE	B	FALSE
+T12	CJM-achromo-007	Achromobacter siphonis	CJM-achromo-007	GCA_990211919	FALSE	TRUE	FALSE	B	FALSE
+T13	CJM-achromo-008	Achromobacter siphonis	CJM-achromo-008	GCA_990211920	FALSE	TRUE	FALSE	B	FALSE
+T14	GCA_059760925.1	Achromobacter siphonis	1011791174	GCA_059760925.1	FALSE	TRUE	FALSE	B	FALSE
+T15	GCA_043119405.1	Achromobacter siphonis	413638	GCA_043119405.1	FALSE	TRUE	FALSE	B	FALSE
+T16	GCA_038049905.1	Achromobacter siphonis	TVCGH4238	GCA_038049905.1	FALSE	TRUE	FALSE	B	TRUE
+T17	GCA_038049885.1	Achromobacter siphonis	TVCGH4589	GCA_038049885.1	FALSE	TRUE	FALSE	B	TRUE
+T18	Achromobacter pulmonis LMG 26696	Achromobacter pulmonis	LMG 26696	GCA_902859765	TRUE	FALSE	FALSE	Reference	FALSE
+T19	Achromobacter ruhlandii LMG 1866	Achromobacter ruhlandii	LMG 1866	GCA_902859695	TRUE	FALSE	FALSE	Reference	FALSE
+T20	Achromobacter insuavis LMG 26845	Achromobacter insuavis	LMG 26845	GCA_902859645	TRUE	FALSE	FALSE	Reference	FALSE
+T21	Achromobacter xylosoxidans NBRC 15126	Achromobacter xylosoxidans	NBRC 15126	GCA_000508285	TRUE	FALSE	FALSE	Reference	FALSE
+T22	Achromobacter deleyi LMG 3458	Achromobacter deleyi	LMG 3458	GCA_902859705	TRUE	FALSE	FALSE	Reference	FALSE
+T23	Achromobacter aegrifaciens LMG 26852	Achromobacter aegrifaciens	LMG 26852	GCA_902859735	TRUE	FALSE	FALSE	Reference	FALSE
+T24	Achromobacter insolitus DSM 23807	Achromobacter insolitus	DSM 23807	GCA_001971645	TRUE	FALSE	FALSE	Reference	FALSE
+T25	Achromobacter anxifer LMG 26857	Achromobacter anxifer	LMG 26857	GCA_903652925	TRUE	FALSE	FALSE	Reference	FALSE
+T26	Achromobacter denitrificans DSM 30026	Achromobacter denitrificans	DSM 30026	GCF_013267395	TRUE	FALSE	FALSE	Reference	FALSE
+T27	Achromobacter denitrificans NBRC 15125	Achromobacter denitrificans	NBRC 15125	GCA_001571365	TRUE	FALSE	FALSE	Reference	FALSE
+T28	Achromobacter agilis LMG 3411	Achromobacter agilis	LMG 3411	GCA_900496965	TRUE	FALSE	FALSE	Reference	FALSE
+T29	Achromobacter veterisilvae LMG 30378T	Achromobacter veterisilvae	LMG 30378	GCA_900496975	TRUE	FALSE	FALSE	Reference	FALSE
+T30	Achromobacter colocynthidis AGC45	Achromobacter colocynthidis	AGC45	GCA_057334535	TRUE	FALSE	FALSE	Reference	FALSE
+T31	Achromobacter spanius DSM 23806	Achromobacter spanius	DSM 23806	GCA_002812705	TRUE	FALSE	FALSE	Reference	FALSE
+T32	Achromobacter kerstersii LMG 3441	Achromobacter kerstersii	LMG 3441	GCA_902859595	TRUE	FALSE	FALSE	Reference	FALSE
+T33	Achromobacter animicus LMG 26690	Achromobacter animicus	LMG 26690	GCA_902859585	TRUE	FALSE	FALSE	Reference	FALSE
+T34	Achromobacter arsenitoxydans SY8	Achromobacter arsenitoxydans	SY8	GCA_000236785	TRUE	FALSE	FALSE	Reference	FALSE
+T35	Bordetella parapertussis ATCC 15311	Bordetella parapertussis	ATCC 15311	GCF_001525545	TRUE	FALSE	FALSE	Reference	FALSE
+T36	Bordetella hinzii ATCC 51783	Bordetella hinzii	ATCC 51783	GCA_001548475	TRUE	FALSE	FALSE	Reference	FALSE
+T37	Bordetella pseudohinzii 8-296-03	Bordetella pseudohinzii	8-296-03	GCF_000657795	TRUE	FALSE	FALSE	Reference	FALSE
+T38	Bordetella avium NCTC 12033	Bordetella avium	NCTC 12033	GCA_900445835	TRUE	FALSE	FALSE	Reference	FALSE

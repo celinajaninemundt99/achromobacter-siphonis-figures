@@ -1,0 +1,36 @@
+original_tip	species	strain	accession	is_type	is_novel
+Alcaligenes_faecalis_DSM30030__GCF_002443155.1	Alcaligenes faecalis	DSM 30030	GCF_002443155.1	TRUE	FALSE
+Pigmentiphaga_kullae_K24__GCF_004216695.1	Pigmentiphaga kullae	K24	GCF_004216695.1	TRUE	FALSE
+CJM-achromo-013_paired	Achromobacter siphonis	CJM-achromo-013	GCA_990211910	FALSE	TRUE
+CJM-achromo-003	Achromobacter siphonis	CJM-achromo-003	GCA_990211918	FALSE	TRUE
+CJM-achromo-021_down	Achromobacter siphonis	CJM-achromo-021	GCA_990211925	TRUE	TRUE
+CJM-achromo-010_paired	Achromobacter siphonis	CJM-achromo-010	GCA_990211926	FALSE	TRUE
+CJM-achromo-007	Achromobacter siphonis	CJM-achromo-007	GCA_990211919	FALSE	TRUE
+CJM-achromo-008_paired	Achromobacter siphonis	CJM-achromo-008	GCA_990211920	FALSE	TRUE
+CJM-achromo-005	Achromobacter siphonis	CJM-achromo-005	GCA_990211927	FALSE	TRUE
+CJM-achromo-006_paired	Achromobacter siphonis	CJM-achromo-006	GCA_990211911	FALSE	TRUE
+CJM-achromo-011_paired	Achromobacter siphonis	CJM-achromo-011	GCA_990211921	FALSE	TRUE
+Achromobacter_insuavis__GCF_902859645.1	Achromobacter insuavis	LMG 26845	GCF_902859645.1	TRUE	FALSE
+Achromobacter_pulmonis__GCF_902859765.1	Achromobacter pulmonis	LMG 26696	GCF_902859765.1	TRUE	FALSE
+Achromobacter_xylosoxidans__GCF_001457475.1	Achromobacter xylosoxidans	NCTC 10807	GCF_001457475.1	TRUE	FALSE
+Achromobacter_dolens__GCF_902859745.1	Achromobacter dolens	LMG 26840	GCF_902859745.1	TRUE	FALSE
+Achromobacter_ruhlandii__GCF_902859695.1	Achromobacter ruhlandii	LMG 1866	GCF_902859695.1	TRUE	FALSE
+Achromobacter_deleyi__GCF_902859705.1	Achromobacter deleyi	LMG 3458	GCF_902859705.1	TRUE	FALSE
+Achromobacter_kerstersii__GCF_902859595.1	Achromobacter kerstersii	LMG 3441	GCF_902859595.1	TRUE	FALSE
+Achromobacter_spanius__GCF_002812705.1	Achromobacter spanius	DSM 23806	GCF_002812705.1	TRUE	FALSE
+Achromobacter_colocynthi__GCF_057334535.1	Achromobacter colocynthidis	AGC45	GCF_057334535.1	TRUE	FALSE
+Achromobacter_piechaudii__GCF_001571245.1	Achromobacter piechaudii	NBRC 102461	GCF_001571245.1	TRUE	FALSE
+Achromobacter_semiaridum__GCF_053543755.1	Achromobacter semiaridus	AGC39	GCF_053543755.1	TRUE	FALSE
+Achromobacter_pestifer__GCF_902859625.1	Achromobacter pestifer	LMG 3431	GCF_902859625.1	TRUE	FALSE
+Achromobacter_marplatensis__GCF_003315095.1	Achromobacter marplatensis	CECT 7342	GCF_003315095.1	TRUE	FALSE
+Achromobacter_maghribensis__GCF_057334215.1	Achromobacter maghribensis	AGC69	GCF_057334215.1	TRUE	FALSE
+Achromobacter_seleniivolatilans__GCF_030864005.1	Achromobacter seleniivolatilans	R39	GCF_030864005.1	TRUE	FALSE
+Achromobacter_animicus__GCF_902859585.1	Achromobacter animicus	LMG 26690	GCF_902859585.1	TRUE	FALSE
+Achromobacter_mucicolens__GCF_902859725.1	Achromobacter mucicolens	LMG 26685	GCF_902859725.1	TRUE	FALSE
+Achromobacter_denitrificans__GCF_013267395.1	Achromobacter denitrificans	FDAARGOS_786	GCF_013267395.1	TRUE	FALSE
+Achromobacter_veterisilvae__GCF_900496975.1	Achromobacter veterisilvae	LMG 30378	GCF_900496975.1	TRUE	FALSE
+Achromobacter_agilis__GCF_900496965.1	Achromobacter agilis	LMG 3411	GCF_900496965.1	TRUE	FALSE
+Achromobacter_insolitus__GCF_001971645.1	Achromobacter insolitus	DSM 23807	GCF_001971645.1	TRUE	FALSE
+Achromobacter_aegrifaciens__GCF_902859735.1	Achromobacter aegrifaciens	LMG 26852	GCF_902859735.1	TRUE	FALSE
+Achromobacter_anxifer__GCF_903652925.1	Achromobacter anxifer	LMG 26857	GCF_903652925.1	TRUE	FALSE
+Achromobacter_aloeverae__GCF_004121055.1	Achromobacter aloeverae	AVA-1	GCF_004121055.1	TRUE	FALSE
