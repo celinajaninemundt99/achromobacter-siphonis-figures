@@ -1,4 +1,4 @@
-# Figure reproduction — Achromobacter siphonis sp. nov.
+# Figure reproduction of *Achromobacter siphonis* sp. nov.
 
 **Author:** Celina Janine F. Mundt  
 Division of Clinical Bacteriology and Mycology, University Hospital Basel, Switzerland  
@@ -32,11 +32,22 @@ minimum reciprocal ANI and dDDH formula d4 values from Tables S7 and S9.
 For Figure 2, the two terminal outgroup branches are each shortened by
 0.25 amino acid substitutions per site for visualization only.
 
-## Software
+## Software requirements
 
-R 4.5.1; ape 5.8.1; phangorn 2.12.1; ggtree 4.2.0; ggplot2 4.0.3;
-dplyr 1.2.1; tibble; scales. The optional svglite package enables SVG
-export. Cairo support is required for PDF/EPS export.
+The figure-generation scripts were developed using **R 4.5.1** and the following R packages:
+
+| Package | Version |
+| --- | --- |
+| ape | 5.8.1 |
+| phangorn | 2.12.1 |
+| ggtree | 4.2.0 |
+| ggplot2 | 4.0.3 |
+| dplyr | 1.2.1 |
+| tibble | 3.3.1 |
+| scales | 1.4.0 |
+| svglite (optional) | 2.2.2 |
+
+The `svglite` package enables SVG export. Cairo graphics support is required for PDF and EPS export. The scripts also record R session information to document the software environment.
 
 ## Usage
 
