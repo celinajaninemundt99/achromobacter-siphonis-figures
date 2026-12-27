@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these scripts in your research, please cite this repository."
+title: "Figure reproduction for Achromobacter siphonis sp. nov."
+type: software
+authors:
+  - family-names: Mundt
+    given-names: Celina Janine F.
+    orcid: "https://orcid.org/0009-0007-9681-0671"
+version: 1.0.0
+repository-code: "https://github.com/celinajaninemundt99/achromobacter-siphonis-figures"
+url: "https://github.com/celinajaninemundt99/achromobacter-siphonis-figures"
+license: MIT
